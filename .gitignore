@@ -1,0 +1,13 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exploration notebooks
+explore.ipynb
+
+# Virtual environment directory
+barkedshop08/
+
+# OS specific files
+.DS_Store
